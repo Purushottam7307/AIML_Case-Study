@@ -6,19 +6,17 @@ This repository implements a pipeline to detect semantic relations (support, con
 # Table of contents
 
 Motivation
+
 Dataset
+
 Features
+
 Repository structure
+
 Requirements
+
 Quick start
-Data cleaning & preprocessing
-Training
-Evaluation & metrics
-Prediction / Inference
-Visualization
-Results & expected outputs
-References
-License
+
 
 # Motivation
 
